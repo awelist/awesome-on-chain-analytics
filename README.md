@@ -36,6 +36,7 @@ Platforms providing dashboards, metrics, and insights into blockchain activity.
 - [IntoTheBlock](https://www.intotheblock.com/) — AI-driven analytics platform for crypto markets.
 - [Santiment](https://santiment.net/) — Data platform combining on-chain, social, and development metrics.
 - [Token Terminal](https://tokenterminal.com/) — Financial analytics for crypto protocols and networks.
+- [AutoCat](https://autocatsol.com/) — Free browser-based Solana analytics desk: 3-second rug check, first-slot bundle analysis, sniper and dev-exit tracking, and whale cluster maps.
 
 ## Blockchain Explorers
 

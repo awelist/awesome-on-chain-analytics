@@ -106,6 +106,7 @@ Sources of blockchain data for research and analysis.
 - [Kaiko](https://www.kaiko.com/) — Market and on-chain data provider.
 - [CryptoCompare](https://www.cryptocompare.com/) — Data and analytics for crypto markets.
 - [Messari Data](https://messari.io/) — Structured datasets and research.
+- [Bridge Incident Registry](https://bir.badjoke-lab.com/) — Registry of 84 cross-chain bridges and 69 incidents, tracking post-incident outcomes — recovery, reimbursement, reopening and shutdown — with sourced evidence.
 
 ## Research & Resources
 

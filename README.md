@@ -74,6 +74,7 @@ Tools for analyzing wallet behavior and identifying patterns.
 - [Arkham](https://arkhamintelligence.com/) — Intelligence platform linking wallets to entities.
 - [Breadcrumbs](https://www.breadcrumbs.app/) — Visualization tool for tracking transaction flows.
 - [DeBank](https://debank.com/) — Wallet tracking and DeFi portfolio analytics.
+- [TrikalD](https://trikaldai.com) — Wallet-flow and exchange-liquidity alerts with timestamped, publicly graded signal ledger.
 - [Zapper](https://zapper.xyz/) — Dashboard for tracking DeFi positions and wallet activity.
 - [Zerion](https://zerion.io/) — Portfolio tracker for on-chain assets and activity.
 

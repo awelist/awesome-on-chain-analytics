@@ -106,6 +106,7 @@ Sources of blockchain data for research and analysis.
 - [Kaiko](https://www.kaiko.com/) — Market and on-chain data provider.
 - [CryptoCompare](https://www.cryptocompare.com/) — Data and analytics for crypto markets.
 - [Messari Data](https://messari.io/) — Structured datasets and research.
+- [Open Blockchain AML Data](https://github.com/randomfish-svg/Open-Blockchain-AML-Data) — SQLite snapshots of multichain address labels for offline research.
 
 ## Research & Resources
 

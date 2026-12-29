@@ -1,31 +1,29 @@
-# Awesome On-Chain Analytics [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome On-Chain Analytics
 
-[![DOI](https://zenodo.org/badge/1194964839.svg)](https://doi.org/10.5281/zenodo.19680789) <br />
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1194964839.svg)](https://doi.org/10.5281/zenodo.19680789)
+
+## Table of Contents
+
+- [Analytics Platforms](#analytics-platforms)
+- [Blockchain Explorers](#blockchain-explorers)
+- [Query & Data Tools](#query-data-tools)
+- [APIs & Data Infrastructure](#apis-data-infrastructure)
+- [Wallet Intelligence & Tracking](#wallet-intelligence-tracking)
+- [DeFi Analytics](#defi-analytics)
+- [Forensics & Compliance](#forensics-compliance)
+- [Datasets](#datasets)
+- [Research & Resources](#research-resources)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 📌 This repository is archived with Zenodo and can be cited using the DOI above.
 
 > A curated list of tools, platforms, datasets, and resources for on-chain analytics — the analysis of blockchain data to understand transactions, wallets, flows, and network behavior.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Analytics Platforms](#analytics-platforms)
-- [Blockchain Explorers](#blockchain-explorers)
-- [Query & Data Tools](#query--data-tools)
-- [APIs & Data Infrastructure](#apis--data-infrastructure)
-- [Wallet Intelligence & Tracking](#wallet-intelligence--tracking)
-- [DeFi Analytics](#defi-analytics)
-- [Forensics & Compliance](#forensics--compliance)
-- [Datasets](#datasets)
-- [Research & Resources](#research--resources)
 
 ## Analytics Platforms
 
@@ -123,7 +121,7 @@ Educational materials and research on on-chain analytics.
 - [Awesome DeFi](https://github.com/brandonhimpfen/awesome-defi) — Platforms and tools for decentralized finance.
 - [Awesome Tokenomics](https://github.com/brandonhimpfen/awesome-tokenomics) — Design and analysis of token-based systems.
 - [Awesome Data Analytics](https://github.com/brandonhimpfen/awesome-data-analytics) — Tools and platforms for data analysis.
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
@@ -132,4 +130,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
